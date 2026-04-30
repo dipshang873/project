@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PropertyHub | Premium Real Estate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .hero-section {
+            display: flex;
+            align-items: center;
+            min-height: 85vh;
+            gap: 50px;
+            padding-bottom: 60px;
+        }
+        .trust-badges {
+            display: flex;
+            gap: 40px;
+            margin-top: 50px;
+            padding: 20px;
+            background: rgba(197, 160, 89, 0.05);
+            border-radius: 15px;
+            border: 1px solid var(--glass-border);
+        }
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.85rem;
+            color: var(--text-dim);
+        }
+        .badge i { color: var(--primary-gold); }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 80px;
+        }
+        .service-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            padding: 35px;
+            border-radius: 20px;
+            transition: var(--transition);
+        }
+        .service-card:hover {
+            border-color: var(--primary-gold);
+            transform: translateY(-10px);
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+        <nav>
+            <a href="index.html" class="logo"><i class="fas fa-house-chimney-window" style="color: var(--primary-gold);"></i> PropertyHub</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="feature.html">Features</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="testimonial.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="btn-gold">Get Started</button>
+        </nav>
+
+        <main class="container">
+            <!-- Hero Section -->
+            <section class="hero-section animate">
+                <div style="flex: 1.2;">
+                    <div style="width: 60px; height: 3px; background: var(--primary-gold); margin-bottom: 20px;"></div>
+                    <h1>Luxury Living <br><span style="color: #fff;">Defined by Trust.</span></h1>
+                    <p style="color: var(--text-dim); margin-bottom: 2.5rem; font-size: 1.1rem; line-height: 1.8;">
+                        Experience the next generation of real estate. From blockchain-secured contracts to AI-driven market insights, we provide a seamless path to your dream home.
+                    </p>
+                    <div style="display: flex; gap: 20px;">
+                        <button class="btn-gold" style="padding: 1.2rem 2.5rem;">Explore Properties</button>
+                        <button style="background: transparent; border: 1px solid var(--glass-border); color: #fff; padding: 1.2rem 2.5rem; border-radius: 5px; cursor: pointer;">Learn More</button>
+                    </div>
+
+                    <div class="trust-badges">
+                        <div class="badge"><i class="fas fa-shield-halved"></i> 100% Secure Escrow</div>
+                        <div class="badge"><i class="fas fa-certificate"></i> Verified Listings</div>
+                        <div class="badge"><i class="fas fa-bolt"></i> Instant Verification</div>
+                    </div>
+                </div>
+
+                <div style="flex: 0.8; text-align: right;">
+                    <div style="position: relative; display: inline-block;">
+                        <!-- Main home page image -->
+                        <img src="mogged.png" style="width: 100%; filter: drop-shadow(0 0 50px rgba(197, 160, 89, 0.15)); position: relative; z-index: 2;" alt="Modern Property Hub Preview">
+                        <!-- Decorative element -->
+                       
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section class="services-grid animate" style="animation-delay: 0.3s;">
+                <div class="service-card">
+                    <i class="fas fa-magnifying-glass-chart"></i>
+                    <h3>Smart Search</h3>
+                    <p style="color: var(--text-dim); margin-top: 15px;">Use our AI filters to find homes based on lifestyle, proximity to schools, and future value[cite: 4, 5].</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-fingerprint"></i>
+                    <h3>Verified Security</h3>
+                    <p style="color: var(--text-dim); margin-top: 15px;">Identity verification is built into our core, ensuring you only deal with legitimate buyers and sellers[cite: 1, 5].</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-file-signature"></i>
+                    <h3>Digital Closing</h3>
+                    <p style="color: var(--text-dim); margin-top: 15px;">Sign legal documents and complete transactions in minutes with our blockchain-backed agreement system[cite: 1, 5].</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="op">
+            <p> 2026 <span>PropertyHub</span> Kathmandu. Developed by Nishan, Bigyan, Santosh, Dipshan and Nibesh.</p>
+        </footer>
+    </div>
+</body>
+</html>
